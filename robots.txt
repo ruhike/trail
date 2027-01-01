@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://trail.ruhike.com/sitemap.xml

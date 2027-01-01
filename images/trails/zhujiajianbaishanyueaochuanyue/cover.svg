@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(328 36% 18%)"/><stop offset="1" stop-color="hsl(8 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(23 70% 72% / .75)"/>
+<polygon points="0,675 0,324 0,370 120,344 240,345 360,334 480,284 600,234 720,235 840,282 960,320 1080,324 1200,330 1200,675" fill="hsl(328 32% 30% / 0.55)"/><polygon points="0,675 0,407 0,352 120,358 240,379 360,373 480,354 600,371 720,429 840,473 960,467 1080,438 1200,432 1200,675" fill="hsl(346 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,496 0,454 120,502 240,521 360,506 480,503 600,534 720,559 840,538 960,486 1080,460 1200,475 1200,675" fill="hsl(4 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">朱家尖白山月岙穿越</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · ZHU JIA JIAN BAI SHAN YUE AO CHUAN YUE</text>
+</svg>

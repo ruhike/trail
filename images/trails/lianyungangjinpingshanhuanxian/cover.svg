@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(293 36% 18%)"/><stop offset="1" stop-color="hsl(333 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(348 70% 72% / .75)"/>
+<polygon points="0,675 0,306 0,384 120,397 240,354 360,292 480,265 600,271 720,266 840,235 960,225 1080,268 1200,334 1200,675" fill="hsl(293 32% 30% / 0.55)"/><polygon points="0,675 0,398 0,426 120,389 240,334 360,320 480,354 600,389 720,389 840,384 960,414 1080,465 1200,480 1200,675" fill="hsl(311 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,491 0,473 120,443 240,440 360,484 480,531 600,535 720,510 840,507 960,530 1080,536 1200,495 1200,675" fill="hsl(329 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">连云港锦屏山环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · LIAN YUN GANG JIN PING SHAN HUAN XIAN</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(186 36% 18%)"/><stop offset="1" stop-color="hsl(226 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(241 70% 72% / .75)"/>
+<polygon points="0,675 0,313 0,264 120,222 240,236 360,277 480,296 600,294 720,314 840,369 960,409 1080,393 1200,344 1200,675" fill="hsl(186 32% 30% / 0.55)"/><polygon points="0,675 0,401 0,333 120,332 240,367 360,386 480,377 600,381 720,426 840,475 960,476 1080,436 1200,406 1200,675" fill="hsl(204 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,493 0,436 120,465 240,486 360,474 480,462 600,492 720,542 840,557 960,526 1080,496 1200,501 1200,675" fill="hsl(222 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">冠嶂古道</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · GUAN ZHANG GU DAO</text>
+</svg>

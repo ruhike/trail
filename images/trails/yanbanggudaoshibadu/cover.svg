@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(110 36% 18%)"/><stop offset="1" stop-color="hsl(150 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(165 70% 72% / .75)"/>
+<polygon points="0,675 0,315 0,261 120,307 240,319 360,319 480,350 600,398 720,410 840,366 960,311 1080,292 1200,295 1200,675" fill="hsl(110 32% 30% / 0.55)"/><polygon points="0,675 0,402 0,483 120,462 240,407 360,374 480,380 600,384 720,356 840,328 960,348 1080,405 1200,445 1200,675" fill="hsl(128 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,493 0,477 120,445 240,438 360,479 480,527 600,535 720,512 840,508 960,533 1080,542 1200,505 1200,675" fill="hsl(146 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">盐帮古道十八渡</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · YAN BANG GU DAO SHI BA DU</text>
+</svg>

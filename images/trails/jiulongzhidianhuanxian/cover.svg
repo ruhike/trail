@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(68 36% 18%)"/><stop offset="1" stop-color="hsl(108 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(123 70% 72% / .75)"/>
+<polygon points="0,675 0,314 0,317 120,284 240,286 360,280 480,247 600,226 720,258 840,323 960,363 1080,360 1200,354 1200,675" fill="hsl(68 32% 30% / 0.55)"/><polygon points="0,675 0,402 0,406 120,452 240,485 360,464 480,414 600,390 720,397 840,391 960,353 1080,322 1200,343 1200,675" fill="hsl(86 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,493 0,447 120,481 240,487 360,470 480,478 600,523 720,559 840,545 960,504 1080,489 1200,504 1200,675" fill="hsl(104 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">九龙之巅环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · JIU LONG ZHI DIAN HUAN XIAN</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(313 36% 18%)"/><stop offset="1" stop-color="hsl(353 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(8 70% 72% / .75)"/>
+<polygon points="0,675 0,336 0,429 120,394 240,358 360,352 480,349 600,311 720,256 840,241 960,280 1080,327 1200,341 1200,675" fill="hsl(313 32% 30% / 0.55)"/><polygon points="0,675 0,413 0,361 120,347 240,383 360,443 480,470 600,455 720,441 840,456 960,469 1080,437 1200,376 1200,675" fill="hsl(331 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,519 0,525 120,512 240,527 360,523 480,484 600,452 720,471 840,518 960,539 1080,526 1200,522 1200,675" fill="hsl(349 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">萧绍古道环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · XIAO SHAO GU DAO HUAN XIAN</text>
+</svg>

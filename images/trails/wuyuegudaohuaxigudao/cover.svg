@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(329 36% 18%)"/><stop offset="1" stop-color="hsl(9 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(24 70% 72% / .75)"/>
+<polygon points="0,675 0,304 0,356 120,382 240,370 360,309 480,251 600,241 720,259 840,258 960,240 1080,252 1200,310 1200,675" fill="hsl(329 32% 30% / 0.55)"/><polygon points="0,675 0,417 0,379 120,417 240,420 360,415 480,442 600,487 720,496 840,454 960,407 1080,398 1200,407 1200,675" fill="hsl(347 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,521 0,567 120,536 240,483 360,465 480,490 600,512 720,500 840,486 960,512 1080,563 1200,585 1200,675" fill="hsl(5 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">吴越古道花溪古道</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · WU YUE GU DAO HUA XI GU DAO</text>
+</svg>

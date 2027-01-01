@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(143 36% 18%)"/><stop offset="1" stop-color="hsl(183 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(198 70% 72% / .75)"/>
+<polygon points="0,675 0,331 0,381 120,402 240,390 360,329 480,271 600,261 720,283 840,289 960,275 1080,287 1200,344 1200,675" fill="hsl(143 32% 30% / 0.55)"/><polygon points="0,675 0,430 0,489 120,513 240,483 360,431 480,409 600,418 720,412 840,375 960,352 1080,382 1200,439 1200,675" fill="hsl(161 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,507 0,562 120,561 240,529 360,515 480,531 600,534 720,496 840,450 960,448 1080,484 1200,508 1200,675" fill="hsl(179 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">四明山十字裤环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · SI MING SHAN SHI ZI KU HUAN XIAN</text>
+</svg>

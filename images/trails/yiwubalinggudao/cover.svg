@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(36 36% 18%)"/><stop offset="1" stop-color="hsl(76 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(91 70% 72% / .75)"/>
+<polygon points="0,675 0,338 0,334 120,398 240,417 360,393 480,377 600,385 720,381 840,333 960,270 1080,250 1200,279 1200,675" fill="hsl(36 32% 30% / 0.55)"/><polygon points="0,675 0,414 0,482 120,494 240,456 360,418 480,414 600,419 720,393 840,346 960,334 1080,374 1200,421 1200,675" fill="hsl(54 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,519 0,580 120,541 240,494 360,486 480,506 600,505 720,475 840,464 960,501 1080,552 1200,564 1200,675" fill="hsl(72 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">义乌八岭古道</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · YI WU BA LING GU DAO</text>
+</svg>

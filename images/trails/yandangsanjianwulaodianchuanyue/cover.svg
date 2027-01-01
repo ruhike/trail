@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(68 36% 18%)"/><stop offset="1" stop-color="hsl(108 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(123 70% 72% / .75)"/>
+<polygon points="0,675 0,334 0,327 120,272 240,267 360,289 480,290 600,275 720,292 840,352 960,408 1080,413 1200,383 1200,675" fill="hsl(68 32% 30% / 0.55)"/><polygon points="0,675 0,432 0,360 120,389 240,448 360,481 480,471 600,459 720,476 840,495 960,469 1080,409 1200,372 1200,675" fill="hsl(86 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,508 0,521 120,559 240,572 360,535 480,487 600,478 720,496 840,495 960,464 1080,450 1200,485 1200,675" fill="hsl(104 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">雁荡三尖五老巅穿越</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · YAN DANG SAN JIAN WU LAO DIAN CHUAN YUE</text>
+</svg>

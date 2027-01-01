@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(118 36% 18%)"/><stop offset="1" stop-color="hsl(158 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(173 70% 72% / .75)"/>
+<polygon points="0,675 0,319 0,289 120,286 240,293 360,342 480,400 600,411 720,374 840,338 960,334 1080,329 1200,289 1200,675" fill="hsl(118 32% 30% / 0.55)"/><polygon points="0,675 0,404 0,463 120,418 240,402 360,410 480,397 600,352 720,322 840,346 960,398 1080,423 1200,415 1200,675" fill="hsl(136 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,494 0,435 120,435 240,479 360,518 480,515 600,499 720,515 840,549 960,551 1080,507 1200,463 1200,675" fill="hsl(154 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">卖花渔村环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · MAI HUA YU CUN HUAN XIAN</text>
+</svg>

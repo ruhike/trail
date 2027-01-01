@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(326 36% 18%)"/><stop offset="1" stop-color="hsl(6 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(21 70% 72% / .75)"/>
+<polygon points="0,675 0,303 0,287 120,309 240,363 360,400 480,381 600,330 720,300 840,300 960,287 1080,242 1200,207 1200,675" fill="hsl(326 32% 30% / 0.55)"/><polygon points="0,675 0,416 0,389 120,385 240,397 360,381 480,349 600,352 720,404 840,455 960,463 1080,445 1200,449 1200,675" fill="hsl(344 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,500 0,485 120,538 240,557 360,533 480,510 600,521 720,536 840,512 960,460 1080,437 1200,463 1200,675" fill="hsl(2 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">天柱山西关东关穿越</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · TIAN ZHU SHAN XI GUAN DONG GUAN CHUAN YUE</text>
+</svg>

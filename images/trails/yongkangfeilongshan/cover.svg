@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(48 36% 18%)"/><stop offset="1" stop-color="hsl(88 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(103 70% 72% / .75)"/>
+<polygon points="0,675 0,324 0,280 120,277 240,259 360,274 480,335 600,393 720,400 840,374 960,363 1080,373 1200,361 1200,675" fill="hsl(48 32% 30% / 0.55)"/><polygon points="0,675 0,427 0,491 120,474 240,454 360,464 480,475 600,446 720,387 840,355 960,373 1080,404 1200,404 1200,675" fill="hsl(66 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,526 0,523 120,476 240,474 360,505 480,517 600,499 720,495 840,534 960,581 1080,586 1200,551 1200,675" fill="hsl(84 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">永康飞龙山</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · YONG KANG FEI LONG SHAN</text>
+</svg>

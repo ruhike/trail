@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(322 36% 18%)"/><stop offset="1" stop-color="hsl(2 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(17 70% 72% / .75)"/>
+<polygon points="0,675 0,301 0,344 120,362 240,371 360,331 480,263 600,228 720,241 840,260 960,253 1080,247 1200,283 1200,675" fill="hsl(322 32% 30% / 0.55)"/><polygon points="0,675 0,415 0,354 120,404 240,429 360,422 480,427 600,465 720,496 840,475 960,420 1080,388 1200,393 1200,675" fill="hsl(340 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,520 0,559 120,553 240,505 360,464 480,470 600,503 720,512 840,494 960,496 1080,538 1200,581 1200,675" fill="hsl(358 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">老山东西穿越</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · LAO SHAN DONG XI CHUAN YUE</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(175 36% 18%)"/><stop offset="1" stop-color="hsl(215 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(230 70% 72% / .75)"/>
+<polygon points="0,675 0,307 0,245 120,247 240,265 360,257 480,243 600,269 720,334 840,383 960,379 1080,352 1200,346 1200,675" fill="hsl(175 32% 30% / 0.55)"/><polygon points="0,675 0,398 0,353 120,371 240,365 360,340 480,344 600,396 720,449 840,457 960,433 1080,427 1200,445 1200,675" fill="hsl(193 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,491 0,478 120,478 240,449 360,434 480,469 600,520 720,536 840,515 960,504 1080,526 1200,541 1200,675" fill="hsl(211 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">千八环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · QIAN BA HUAN XIAN</text>
+</svg>

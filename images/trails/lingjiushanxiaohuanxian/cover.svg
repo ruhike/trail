@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(178 36% 18%)"/><stop offset="1" stop-color="hsl(218 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(233 70% 72% / .75)"/>
+<polygon points="0,675 0,329 0,295 120,282 240,252 360,255 480,310 600,371 720,389 840,375 960,375 1080,396 1200,392 1200,675" fill="hsl(178 32% 30% / 0.55)"/><polygon points="0,675 0,429 0,496 120,444 240,394 360,387 480,403 600,396 720,369 840,371 960,421 1080,476 1200,486 1200,675" fill="hsl(196 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,507 0,534 120,517 240,529 360,560 480,558 600,512 720,468 840,469 960,492 1080,490 1200,464 1200,675" fill="hsl(214 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">灵鹫山小环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · LING JIU SHAN XIAO HUAN XIAN</text>
+</svg>

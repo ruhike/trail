@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(258 36% 18%)"/><stop offset="1" stop-color="hsl(298 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(313 70% 72% / .75)"/>
+<polygon points="0,675 0,329 0,245 120,298 240,338 360,342 480,347 600,383 720,421 840,411 960,354 1080,305 1200,297 1200,675" fill="hsl(258 32% 30% / 0.55)"/><polygon points="0,675 0,409 0,392 120,393 240,362 360,333 480,353 600,410 720,447 840,442 960,432 1080,453 1200,478 1200,675" fill="hsl(276 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,517 0,578 120,552 240,499 360,476 480,493 600,506 720,486 840,465 960,487 1080,540 1200,569 1200,675" fill="hsl(294 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">仙居公盂岩环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · XIAN JU GONG YU YAN HUAN XIAN</text>
+</svg>

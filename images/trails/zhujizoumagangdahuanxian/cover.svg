@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(15 36% 18%)"/><stop offset="1" stop-color="hsl(55 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(70 70% 72% / .75)"/>
+<polygon points="0,675 0,307 0,320 120,323 240,358 360,398 480,391 600,335 720,285 840,276 960,279 1080,256 1200,223 1200,675" fill="hsl(15 32% 30% / 0.55)"/><polygon points="0,675 0,398 0,335 120,361 240,421 360,458 480,447 600,426 720,434 840,450 960,428 1080,369 1200,329 1200,675" fill="hsl(33 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,491 0,427 120,458 240,490 360,486 480,473 600,494 720,541 840,559 960,527 1080,487 1200,484 1200,675" fill="hsl(51 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">诸暨走马岗大环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · ZHU JI ZOU MA GANG DA HUAN XIAN</text>
+</svg>

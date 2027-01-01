@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(170 36% 18%)"/><stop offset="1" stop-color="hsl(210 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(225 70% 72% / .75)"/>
+<polygon points="0,675 0,305 0,270 120,290 240,348 360,396 480,389 600,346 720,320 840,321 960,307 1080,257 1200,212 1200,675" fill="hsl(170 32% 30% / 0.55)"/><polygon points="0,675 0,417 0,412 120,406 240,413 360,391 480,349 600,340 720,383 840,434 960,446 1080,435 1200,446 1200,675" fill="hsl(188 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,501 0,465 120,518 240,544 360,528 480,513 600,531 720,553 840,534 960,481 1080,450 1200,465 1200,675" fill="hsl(206 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">寿宁山羊尖</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · SHOU NING SHAN YANG JIAN</text>
+</svg>

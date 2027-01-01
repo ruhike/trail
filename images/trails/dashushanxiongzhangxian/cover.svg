@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(181 36% 18%)"/><stop offset="1" stop-color="hsl(221 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(236 70% 72% / .75)"/>
+<polygon points="0,675 0,330 0,252 120,237 240,274 360,313 480,320 600,323 720,359 840,412 960,426 1080,385 1200,336 1200,675" fill="hsl(181 32% 30% / 0.55)"/><polygon points="0,675 0,430 0,441 120,445 240,447 360,410 480,360 600,352 720,392 840,430 960,432 1080,427 1200,455 1200,675" fill="hsl(199 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,507 0,521 120,566 240,568 360,530 480,503 600,512 720,521 840,492 960,449 1080,445 1200,485 1200,675" fill="hsl(217 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">大蜀山熊掌线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · DA SHU SHAN XIONG ZHANG XIAN</text>
+</svg>

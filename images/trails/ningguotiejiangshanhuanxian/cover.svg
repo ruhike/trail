@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(278 36% 18%)"/><stop offset="1" stop-color="hsl(318 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(333 70% 72% / .75)"/>
+<polygon points="0,675 0,319 0,327 120,264 240,228 360,248 480,286 600,298 720,296 840,323 960,381 1080,416 1200,393 1200,675" fill="hsl(278 32% 30% / 0.55)"/><polygon points="0,675 0,424 0,407 120,360 240,363 360,393 480,401 600,387 720,397 840,448 960,496 1080,494 1200,457 1200,675" fill="hsl(296 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,524 0,486 120,478 240,503 360,511 480,490 600,481 720,517 840,568 960,580 1080,552 1200,534 1200,675" fill="hsl(314 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">宁国铁匠山环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · NING GUO TIE JIANG SHAN HUAN XIAN</text>
+</svg>

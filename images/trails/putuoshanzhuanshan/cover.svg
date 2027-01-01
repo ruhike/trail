@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(355 36% 18%)"/><stop offset="1" stop-color="hsl(35 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(50 70% 72% / .75)"/>
+<polygon points="0,675 0,337 0,263 120,262 240,291 360,301 480,292 600,309 720,367 840,421 960,422 1080,384 1200,361 1200,675" fill="hsl(355 32% 30% / 0.55)"/><polygon points="0,675 0,413 0,391 120,451 240,482 360,464 480,439 600,443 720,454 840,428 960,370 1080,337 1200,357 1200,675" fill="hsl(13 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,519 0,559 120,563 240,522 360,473 480,467 600,496 720,509 840,492 960,484 1080,521 1200,570 1200,675" fill="hsl(31 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">普陀山转山</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · PU TUO SHAN ZHUAN SHAN</text>
+</svg>

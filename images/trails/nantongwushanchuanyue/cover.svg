@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(350 36% 18%)"/><stop offset="1" stop-color="hsl(30 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(45 70% 72% / .75)"/>
+<polygon points="0,675 0,315 0,411 120,377 240,316 360,284 480,286 600,281 720,247 840,227 960,261 1080,326 1200,365 1200,675" fill="hsl(350 32% 30% / 0.55)"/><polygon points="0,675 0,422 0,406 120,395 240,412 360,464 480,502 600,487 720,444 840,425 960,433 1080,424 1200,379 1200,675" fill="hsl(8 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,523 0,518 120,479 240,487 360,509 480,503 600,478 720,484 840,533 960,575 1080,570 1200,541 1200,675" fill="hsl(26 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">南通五山穿越</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · NAN TONG WU SHAN CHUAN YUE</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(329 36% 18%)"/><stop offset="1" stop-color="hsl(9 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(24 70% 72% / .75)"/>
+<polygon points="0,675 0,324 0,325 120,350 240,347 360,360 480,398 600,415 720,376 840,312 960,281 1080,286 1200,285 1200,675" fill="hsl(329 32% 30% / 0.55)"/><polygon points="0,675 0,427 0,396 120,371 240,369 360,417 480,473 600,487 720,464 840,455 960,472 1080,475 1200,431 1200,675" fill="hsl(347 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,526 0,510 120,468 240,474 360,509 480,522 600,505 720,505 840,546 960,588 1080,584 1200,545 1200,675" fill="hsl(5 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">镇江南山越野赛</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · ZHEN JIANG NAN SHAN YUE YE SAI</text>
+</svg>

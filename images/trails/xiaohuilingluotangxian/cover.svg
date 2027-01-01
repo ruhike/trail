@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(84 36% 18%)"/><stop offset="1" stop-color="hsl(124 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(139 70% 72% / .75)"/>
+<polygon points="0,675 0,322 0,360 120,318 240,255 360,230 480,259 600,295 720,302 840,302 960,338 1080,395 1200,419 1200,675" fill="hsl(84 32% 30% / 0.55)"/><polygon points="0,675 0,406 0,470 120,449 240,432 360,445 480,454 600,419 720,359 840,334 960,357 1080,384 1200,382 1200,675" fill="hsl(102 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,495 0,455 120,438 240,469 360,521 480,541 600,521 720,508 840,528 960,545 1080,518 1200,465 1200,675" fill="hsl(120 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">晓辉岭螺塘线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · XIAO HUI LING LUO TANG XIAN</text>
+</svg>

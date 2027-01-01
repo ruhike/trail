@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(200 36% 18%)"/><stop offset="1" stop-color="hsl(240 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(255 70% 72% / .75)"/>
+<polygon points="0,675 0,300 0,374 120,371 240,316 360,253 480,234 600,252 720,257 840,240 960,243 1080,295 1200,359 1200,675" fill="hsl(200 32% 30% / 0.55)"/><polygon points="0,675 0,415 0,413 120,379 240,339 360,343 480,393 600,435 720,437 840,429 960,452 1080,487 1200,484 1200,675" fill="hsl(218 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,500 0,490 120,472 240,479 360,525 480,563 600,553 720,515 840,501 960,516 1080,515 1200,475 1200,675" fill="hsl(236 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">敕木山环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · CHI MU SHAN HUAN XIAN</text>
+</svg>

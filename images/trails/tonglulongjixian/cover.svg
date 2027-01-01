@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(120 36% 18%)"/><stop offset="1" stop-color="hsl(160 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(175 70% 72% / .75)"/>
+<polygon points="0,675 0,300 0,386 120,364 240,336 360,336 480,337 600,299 720,236 840,207 960,233 1080,272 1200,283 1200,675" fill="hsl(120 32% 30% / 0.55)"/><polygon points="0,675 0,395 0,433 120,381 240,366 360,377 480,369 600,335 720,323 840,363 960,420 1080,441 1200,426 1200,675" fill="hsl(138 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,490 0,442 120,431 240,462 360,484 480,473 600,462 720,492 840,541 960,555 1080,522 1200,491 1200,675" fill="hsl(156 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">桐庐龙脊线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · TONG LU LONG JI XIAN</text>
+</svg>

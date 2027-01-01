@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(301 36% 18%)"/><stop offset="1" stop-color="hsl(341 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(356 70% 72% / .75)"/>
+<polygon points="0,675 0,330 0,420 120,385 240,320 360,283 480,287 600,291 720,268 840,252 960,285 1080,352 1200,394 1200,675" fill="hsl(301 32% 30% / 0.55)"/><polygon points="0,675 0,430 0,506 120,464 240,430 360,431 480,433 600,400 720,356 840,354 960,400 1080,443 1200,447 1200,675" fill="hsl(319 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,507 0,542 120,519 240,528 360,546 480,525 600,473 720,445 840,466 960,498 1080,498 1200,481 1200,675" fill="hsl(337 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">多云尖白马尖天河尖大环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · DUO YUN JIAN BAI MA JIAN TIAN HE JIAN DA HUAN XIAN</text>
+</svg>

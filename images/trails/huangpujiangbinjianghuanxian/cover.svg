@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(5 36% 18%)"/><stop offset="1" stop-color="hsl(45 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(60 70% 72% / .75)"/>
+<polygon points="0,675 0,322 0,283 120,267 240,246 360,268 480,332 600,384 720,386 840,367 960,370 1080,385 1200,365 1200,675" fill="hsl(5 32% 30% / 0.55)"/><polygon points="0,675 0,406 0,372 120,347 240,352 360,403 480,457 600,464 720,441 840,435 960,454 1080,451 1200,403 1200,675" fill="hsl(23 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,495 0,456 120,445 240,482 360,533 480,546 600,521 720,507 840,525 960,537 1080,505 1200,453 1200,675" fill="hsl(41 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">黄浦江滨江环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · HUANG PU JIANG BIN JIANG HUAN XIAN</text>
+</svg>

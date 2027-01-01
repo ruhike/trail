@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(38 36% 18%)"/><stop offset="1" stop-color="hsl(78 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(93 70% 72% / .75)"/>
+<polygon points="0,675 0,319 0,314 120,303 240,303 360,275 480,234 600,232 720,284 840,340 960,356 1080,350 1200,366 1200,675" fill="hsl(38 32% 30% / 0.55)"/><polygon points="0,675 0,424 0,355 120,398 240,421 360,414 480,420 600,462 720,504 840,495 960,448 1080,415 1200,418 1200,675" fill="hsl(56 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,504 0,536 120,565 240,545 360,515 480,516 600,534 720,519 840,470 960,439 1080,459 1200,496 1200,675" fill="hsl(74 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">云龙山泰山凤凰山</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · YUN LONG SHAN TAI SHAN FENG HUANG SHAN</text>
+</svg>

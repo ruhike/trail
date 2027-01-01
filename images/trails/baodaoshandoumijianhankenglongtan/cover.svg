@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(292 36% 18%)"/><stop offset="1" stop-color="hsl(332 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(347 70% 72% / .75)"/>
+<polygon points="0,675 0,326 0,323 120,348 240,346 360,360 480,400 600,419 720,381 840,318 960,286 1080,291 1200,288 1200,675" fill="hsl(292 32% 30% / 0.55)"/><polygon points="0,675 0,408 0,461 120,404 240,359 360,361 480,380 600,373 720,352 840,364 960,420 1080,468 1200,468 1200,675" fill="hsl(310 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,496 0,471 120,461 240,493 360,544 480,558 600,528 720,501 840,510 960,522 1080,496 1200,447 1200,675" fill="hsl(328 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">薄刀山斗米尖寒坑龙潭</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · BAO DAO SHAN DOU MI JIAN HAN KENG LONG TAN</text>
+</svg>

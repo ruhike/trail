@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(323 36% 18%)"/><stop offset="1" stop-color="hsl(3 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(18 70% 72% / .75)"/>
+<polygon points="0,675 0,321 0,392 120,419 240,389 360,335 480,309 600,311 720,295 840,251 960,226 1080,259 1200,319 1200,675" fill="hsl(323 32% 30% / 0.55)"/><polygon points="0,675 0,425 0,477 120,484 240,460 360,453 480,471 600,469 720,421 840,366 960,357 1080,386 1200,405 1200,675" fill="hsl(341 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,505 0,518 120,504 240,505 360,542 480,572 600,553 720,504 840,481 960,494 1080,501 1200,472 1200,675" fill="hsl(359 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">徽杭古道</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · HUI HANG GU DAO</text>
+</svg>

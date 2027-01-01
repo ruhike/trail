@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(30 36% 18%)"/><stop offset="1" stop-color="hsl(70 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(85 70% 72% / .75)"/>
+<polygon points="0,675 0,315 0,347 120,285 240,264 360,274 480,271 600,245 720,243 840,293 960,359 1080,384 1200,368 1200,675" fill="hsl(30 32% 30% / 0.55)"/><polygon points="0,675 0,422 0,346 120,350 240,400 360,441 480,442 600,435 720,459 840,495 960,491 1080,440 1200,392 1200,675" fill="hsl(48 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,503 0,490 120,535 240,570 360,554 480,513 600,496 720,511 840,510 960,472 1080,437 1200,451 1200,675" fill="hsl(66 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">瓦屋山丫髻山马山环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · WA WU SHAN YA JI SHAN MA SHAN HUAN XIAN</text>
+</svg>

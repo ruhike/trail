@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(141 36% 18%)"/><stop offset="1" stop-color="hsl(181 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(196 70% 72% / .75)"/>
+<polygon points="0,675 0,310 0,304 120,257 240,215 360,228 480,282 600,321 720,324 840,330 960,366 1080,403 1200,389 1200,675" fill="hsl(141 32% 30% / 0.55)"/><polygon points="0,675 0,420 0,488 120,444 240,421 360,427 480,421 600,380 720,340 840,352 960,401 1080,434 1200,430 1200,675" fill="hsl(159 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,502 0,482 120,487 240,530 360,568 480,555 600,514 720,496 840,510 960,511 1080,474 1200,437 1200,675" fill="hsl(177 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">绩溪龙须山环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · JI XI LONG XU SHAN HUAN XIAN</text>
+</svg>

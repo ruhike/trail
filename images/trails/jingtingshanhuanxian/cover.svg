@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(164 36% 18%)"/><stop offset="1" stop-color="hsl(204 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(219 70% 72% / .75)"/>
+<polygon points="0,675 0,302 0,256 120,285 240,349 360,391 480,378 600,341 720,326 840,330 960,307 1080,250 1200,208 1200,675" fill="hsl(164 32% 30% / 0.55)"/><polygon points="0,675 0,416 0,416 120,418 240,420 360,387 480,342 600,340 720,386 840,428 960,432 1080,425 1200,448 1200,675" fill="hsl(182 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,500 0,467 120,517 240,534 360,516 480,511 600,539 720,559 840,531 960,479 1080,456 1200,474 1200,675" fill="hsl(200 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">敬亭山环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · JING TING SHAN HUAN XIAN</text>
+</svg>

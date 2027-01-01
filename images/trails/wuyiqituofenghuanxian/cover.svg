@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(50 36% 18%)"/><stop offset="1" stop-color="hsl(90 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(105 70% 72% / .75)"/>
+<polygon points="0,675 0,305 0,316 120,310 240,306 360,267 480,218 600,213 720,260 840,309 960,321 1080,321 1200,348 1200,675" fill="hsl(50 32% 30% / 0.55)"/><polygon points="0,675 0,397 0,402 120,458 240,471 360,440 480,414 600,420 720,423 840,387 960,333 1080,318 1200,353 1200,675" fill="hsl(68 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,491 0,471 120,478 240,454 360,442 480,477 600,529 720,544 840,519 960,503 1080,519 1200,532 1200,675" fill="hsl(86 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">武义七驼峰环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · WU YI QI TUO FENG HUAN XIAN</text>
+</svg>

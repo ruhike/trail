@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(6 36% 18%)"/><stop offset="1" stop-color="hsl(46 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(61 70% 72% / .75)"/>
+<polygon points="0,675 0,303 0,254 120,209 240,219 360,269 480,304 600,306 720,315 840,357 960,397 1080,386 1200,331 1200,675" fill="hsl(6 32% 30% / 0.55)"/><polygon points="0,675 0,416 0,400 120,424 240,475 360,499 480,470 600,424 720,409 840,417 960,403 1080,359 1200,335 1200,675" fill="hsl(24 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,520 0,518 120,529 240,536 360,505 480,461 600,458 720,499 840,531 960,526 1080,514 1200,537 1200,675" fill="hsl(42 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">乌霞山马仁山</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · WU XIA SHAN MA REN SHAN</text>
+</svg>

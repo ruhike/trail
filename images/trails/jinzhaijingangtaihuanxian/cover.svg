@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(51 36% 18%)"/><stop offset="1" stop-color="hsl(91 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(106 70% 72% / .75)"/>
+<polygon points="0,675 0,325 0,394 120,397 240,373 360,366 480,378 600,362 720,302 840,247 960,243 1080,277 1200,296 1200,675" fill="hsl(51 32% 30% / 0.55)"/><polygon points="0,675 0,407 0,413 120,404 240,418 360,463 480,490 600,463 720,410 840,387 960,395 1080,390 1200,354 1200,675" fill="hsl(69 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,496 0,453 120,446 240,487 360,536 480,544 600,519 720,509 840,530 960,539 1080,502 1200,451 1200,675" fill="hsl(87 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">金寨金刚台环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · JIN ZHAI JIN GANG TAI HUAN XIAN</text>
+</svg>

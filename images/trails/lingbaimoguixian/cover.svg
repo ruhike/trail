@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(83 36% 18%)"/><stop offset="1" stop-color="hsl(123 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(138 70% 72% / .75)"/>
+<polygon points="0,675 0,321 0,372 120,361 240,370 360,396 480,390 600,333 720,271 840,255 960,273 1080,278 1200,261 1200,675" fill="hsl(83 32% 30% / 0.55)"/><polygon points="0,675 0,425 0,462 120,439 240,446 360,445 480,404 600,354 720,349 840,389 960,422 1080,421 1200,419 1200,675" fill="hsl(101 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,525 0,499 120,503 240,519 360,504 480,471 600,471 720,517 840,560 960,561 1080,539 1200,544 1200,675" fill="hsl(119 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">灵白魔鬼线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · LING BAI MO GUI XIAN</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(211 36% 18%)"/><stop offset="1" stop-color="hsl(251 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(266 70% 72% / .75)"/>
+<polygon points="0,675 0,325 0,265 120,228 240,249 360,300 480,330 600,330 720,343 840,388 960,422 1080,400 1200,342 1200,675" fill="hsl(211 32% 30% / 0.55)"/><polygon points="0,675 0,407 0,330 120,335 240,380 360,412 480,408 600,408 720,443 840,484 960,480 1080,431 1200,391 1200,675" fill="hsl(229 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,496 0,432 120,469 240,503 360,499 480,487 600,508 720,551 840,562 960,524 1080,483 1200,480 1200,675" fill="hsl(247 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">松郡九峰</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · SONG JUN JIU FENG</text>
+</svg>

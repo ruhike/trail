@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(325 36% 18%)"/><stop offset="1" stop-color="hsl(5 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(20 70% 72% / .75)"/>
+<polygon points="0,675 0,302 0,400 120,372 240,320 360,294 480,295 600,279 720,234 840,206 960,236 1080,296 1200,329 1200,675" fill="hsl(325 32% 30% / 0.55)"/><polygon points="0,675 0,416 0,383 120,366 240,385 360,443 480,485 600,477 720,446 840,439 960,452 1080,438 1200,385 1200,675" fill="hsl(343 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,520 0,530 120,496 240,503 360,516 480,497 600,463 720,466 840,514 960,554 1080,551 1200,532 1200,675" fill="hsl(1 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">周潭大山环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · ZHOU TAN DA SHAN HUAN XIAN</text>
+</svg>

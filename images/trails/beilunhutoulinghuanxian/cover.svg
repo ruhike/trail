@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(240 36% 18%)"/><stop offset="1" stop-color="hsl(280 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(295 70% 72% / .75)"/>
+<polygon points="0,675 0,320 0,254 120,291 240,299 360,298 480,331 600,390 720,417 840,388 960,341 1080,323 1200,324 1200,675" fill="hsl(240 32% 30% / 0.55)"/><polygon points="0,675 0,405 0,421 120,390 240,340 360,324 480,361 600,404 720,412 840,404 960,426 1080,471 1200,486 1200,675" fill="hsl(258 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,515 0,579 120,538 240,503 360,506 480,519 600,499 720,460 840,453 960,494 1080,536 1200,539 1200,675" fill="hsl(276 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">北仑虎头岭环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · BEI LUN HU TOU LING HUAN XIAN</text>
+</svg>

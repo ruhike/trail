@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(88 36% 18%)"/><stop offset="1" stop-color="hsl(128 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(143 70% 72% / .75)"/>
+<polygon points="0,675 0,304 0,328 120,329 240,296 360,237 480,208 600,236 720,282 840,299 960,298 1080,323 1200,375 1200,675" fill="hsl(88 32% 30% / 0.55)"/><polygon points="0,675 0,417 0,468 120,455 240,399 360,352 480,355 600,386 720,395 840,381 960,391 1080,442 1200,490 1200,675" fill="hsl(106 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,521 0,580 120,542 240,492 360,481 480,503 600,508 720,482 840,470 960,505 1080,557 1200,572 1200,675" fill="hsl(124 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">松岭古道</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · SONG LING GU DAO</text>
+</svg>

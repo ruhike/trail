@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(83 36% 18%)"/><stop offset="1" stop-color="hsl(123 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(138 70% 72% / .75)"/>
+<polygon points="0,675 0,301 0,361 120,330 240,264 360,220 480,230 600,260 720,266 840,259 960,285 1080,347 1200,391 1200,675" fill="hsl(83 32% 30% / 0.55)"/><polygon points="0,675 0,415 0,480 120,429 240,377 360,370 480,387 600,383 720,358 840,359 960,409 1080,464 1200,474 1200,675" fill="hsl(101 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,520 0,560 120,514 240,501 360,517 480,514 600,479 720,455 840,482 960,532 1080,552 1200,536 1200,675" fill="hsl(119 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">萧绍古道</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · XIAO SHAO GU DAO</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(182 36% 18%)"/><stop offset="1" stop-color="hsl(222 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(237 70% 72% / .75)"/>
+<polygon points="0,675 0,331 0,426 120,401 240,339 360,300 480,300 600,299 720,269 840,244 960,269 1080,334 1200,380 1200,675" fill="hsl(182 32% 30% / 0.55)"/><polygon points="0,675 0,410 0,417 120,361 240,331 360,354 480,393 600,403 720,394 840,413 960,463 1080,493 1200,469 1200,675" fill="hsl(200 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,497 0,458 120,443 240,477 360,529 480,546 600,524 720,510 840,528 960,543 1080,514 1200,461 1200,675" fill="hsl(218 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">宁波十连坑</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · NING BO SHI LIAN KENG</text>
+</svg>

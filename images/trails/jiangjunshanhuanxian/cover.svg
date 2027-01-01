@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(160 36% 18%)"/><stop offset="1" stop-color="hsl(200 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(215 70% 72% / .75)"/>
+<polygon points="0,675 0,300 0,269 120,330 240,351 360,340 480,346 600,372 720,373 840,322 960,258 1080,234 1200,250 1200,675" fill="hsl(160 32% 30% / 0.55)"/><polygon points="0,675 0,415 0,468 120,443 240,383 360,346 480,360 600,389 720,390 840,377 960,397 1080,453 1200,492 1200,675" fill="hsl(178 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,500 0,500 120,488 240,482 360,516 480,560 600,562 720,522 840,492 960,499 1080,509 1200,484 1200,675" fill="hsl(196 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">将军山环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · JIANG JUN SHAN HUAN XIAN</text>
+</svg>

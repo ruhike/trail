@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(304 36% 18%)"/><stop offset="1" stop-color="hsl(344 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(359 70% 72% / .75)"/>
+<polygon points="0,675 0,312 0,355 120,371 240,373 360,326 480,260 600,233 720,253 840,274 960,269 1080,268 1200,310 1200,675" fill="hsl(304 32% 30% / 0.55)"/><polygon points="0,675 0,401 0,385 120,393 240,372 360,332 480,326 600,372 720,423 840,434 960,422 1080,432 1200,464 1200,675" fill="hsl(322 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,493 0,473 120,487 240,471 360,468 480,506 600,552 720,553 840,516 960,492 1080,502 1200,510 1200,675" fill="hsl(340 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">温岭黄金海岸跑山赛</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · WEN LING HUANG JIN HAI AN PAO SHAN SAI</text>
+</svg>

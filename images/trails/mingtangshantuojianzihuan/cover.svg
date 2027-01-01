@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(86 36% 18%)"/><stop offset="1" stop-color="hsl(126 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(141 70% 72% / .75)"/>
+<polygon points="0,675 0,303 0,337 120,376 240,395 360,358 480,295 600,261 720,266 840,265 960,237 1080,221 1200,257 1200,675" fill="hsl(86 32% 30% / 0.55)"/><polygon points="0,675 0,416 0,428 120,481 240,488 360,455 480,433 600,441 720,440 840,399 960,347 1080,339 1200,377 1200,675" fill="hsl(104 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,500 0,505 120,529 240,515 360,508 480,534 600,561 720,543 840,491 960,461 1080,474 1200,490 1200,675" fill="hsl(122 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">明堂山驮尖8字环</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · MING TANG SHAN TUO JIAN ZI HUAN</text>
+</svg>

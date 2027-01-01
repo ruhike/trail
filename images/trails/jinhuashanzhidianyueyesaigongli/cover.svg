@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(131 36% 18%)"/><stop offset="1" stop-color="hsl(171 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(186 70% 72% / .75)"/>
+<polygon points="0,675 0,325 0,266 120,231 240,253 360,296 480,313 600,311 720,335 840,390 960,423 1080,399 1200,347 1200,675" fill="hsl(131 32% 30% / 0.55)"/><polygon points="0,675 0,407 0,380 120,421 240,474 360,485 480,449 600,417 720,417 840,421 960,389 1080,339 1200,327 1200,675" fill="hsl(149 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,516 0,525 120,543 240,536 360,491 480,453 600,464 720,503 840,518 960,504 1080,504 1200,543 1200,675" fill="hsl(167 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">金华山之巅越野赛100公里</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · JIN HUA SHAN ZHI DIAN YUE YE SAI GONG LI</text>
+</svg>

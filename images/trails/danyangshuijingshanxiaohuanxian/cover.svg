@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(37 36% 18%)"/><stop offset="1" stop-color="hsl(77 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(92 70% 72% / .75)"/>
+<polygon points="0,675 0,318 0,326 120,282 240,281 360,284 480,259 600,234 720,257 840,322 960,371 1080,373 1200,360 1200,675" fill="hsl(37 32% 30% / 0.55)"/><polygon points="0,675 0,424 0,342 120,372 240,421 360,440 480,431 600,441 720,481 840,505 960,475 1080,420 1200,394 1200,675" fill="hsl(55 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,504 0,509 120,557 240,568 360,534 480,503 600,509 720,521 840,497 960,452 1080,438 1200,474 1200,675" fill="hsl(73 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">丹阳水晶山小环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · DAN YANG SHUI JING SHAN XIAO HUAN XIAN</text>
+</svg>

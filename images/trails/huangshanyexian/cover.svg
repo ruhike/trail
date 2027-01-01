@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(306 36% 18%)"/><stop offset="1" stop-color="hsl(346 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(1 70% 72% / .75)"/>
+<polygon points="0,675 0,333 0,252 120,273 240,337 360,389 480,392 600,376 720,384 840,402 960,383 1080,319 1200,265 1200,675" fill="hsl(306 32% 30% / 0.55)"/><polygon points="0,675 0,431 0,386 120,440 240,491 360,493 480,466 600,457 720,472 840,466 960,417 1080,365 1200,361 1200,675" fill="hsl(324 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,508 0,515 120,562 240,567 360,533 480,512 600,524 720,532 840,500 960,453 1080,445 1200,482 1200,675" fill="hsl(342 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">黄山野线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · HUANG SHAN YE XIAN</text>
+</svg>

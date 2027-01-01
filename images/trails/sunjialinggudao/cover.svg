@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(344 36% 18%)"/><stop offset="1" stop-color="hsl(24 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(39 70% 72% / .75)"/>
+<polygon points="0,675 0,312 0,248 120,288 240,355 360,391 480,377 600,353 720,355 840,360 960,326 1080,261 1200,224 1200,675" fill="hsl(344 32% 30% / 0.55)"/><polygon points="0,675 0,401 0,393 120,448 240,481 360,461 480,421 600,409 720,418 840,402 960,352 1080,319 1200,340 1200,675" fill="hsl(2 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,513 0,550 120,581 240,562 360,515 480,494 600,507 720,511 840,480 960,449 1080,466 1200,516 1200,675" fill="hsl(20 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">孙家岭古道</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · SUN JIA LING GU DAO</text>
+</svg>

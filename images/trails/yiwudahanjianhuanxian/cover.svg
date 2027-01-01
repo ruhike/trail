@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(358 36% 18%)"/><stop offset="1" stop-color="hsl(38 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(53 70% 72% / .75)"/>
+<polygon points="0,675 0,319 0,384 120,338 240,323 360,324 480,297 600,245 720,222 840,257 960,311 1080,335 1200,334 1200,675" fill="hsl(358 32% 30% / 0.55)"/><polygon points="0,675 0,424 0,372 120,400 240,460 360,494 480,478 600,450 720,451 840,463 960,440 1080,383 1200,347 1200,675" fill="hsl(16 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,524 0,495 120,508 240,518 360,493 480,465 600,480 720,531 840,564 960,553 1080,536 1200,551 1200,675" fill="hsl(34 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">义乌大寒尖环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · YI WU DA HAN JIAN HUAN XIAN</text>
+</svg>

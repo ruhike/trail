@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(334 36% 18%)"/><stop offset="1" stop-color="hsl(14 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(29 70% 72% / .75)"/>
+<polygon points="0,675 0,327 0,314 120,254 240,232 360,265 480,308 600,320 720,320 840,350 960,404 1080,425 1200,389 1200,675" fill="hsl(334 32% 30% / 0.55)"/><polygon points="0,675 0,408 0,378 120,384 240,431 360,481 480,482 600,443 720,417 840,422 960,421 1080,381 1200,334 1200,675" fill="hsl(352 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,516 0,528 120,532 240,550 360,535 480,485 600,453 720,470 840,506 960,512 1080,496 1200,504 1200,675" fill="hsl(10 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">五龙山环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · WU LONG SHAN HUAN XIAN</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(11 36% 18%)"/><stop offset="1" stop-color="hsl(51 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(66 70% 72% / .75)"/>
+<polygon points="0,675 0,305 0,277 120,239 240,212 360,241 480,303 600,343 720,342 840,341 960,368 1080,390 1200,363 1200,675" fill="hsl(11 32% 30% / 0.55)"/><polygon points="0,675 0,417 0,438 120,429 240,445 360,484 480,493 600,450 720,396 840,381 960,394 1080,389 1200,358 1200,675" fill="hsl(29 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,521 0,527 120,498 240,508 360,518 480,494 600,461 720,470 840,519 960,555 1080,547 1200,531 1200,675" fill="hsl(47 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">紫金山红石谷</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · ZI JIN SHAN HONG SHI GU</text>
+</svg>

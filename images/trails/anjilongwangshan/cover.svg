@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(85 36% 18%)"/><stop offset="1" stop-color="hsl(125 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(140 70% 72% / .75)"/>
+<polygon points="0,675 0,322 0,336 120,379 240,418 360,402 480,346 600,304 720,300 840,298 960,265 1080,232 1200,248 1200,675" fill="hsl(85 32% 30% / 0.55)"/><polygon points="0,675 0,426 0,465 120,485 240,467 360,408 480,365 600,371 720,397 840,397 960,381 1080,396 1200,451 1200,675" fill="hsl(103 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,525 0,538 120,534 240,493 360,459 480,474 600,518 720,539 840,526 960,523 1080,557 1200,590 1200,675" fill="hsl(121 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">安吉龙王山</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · AN JI LONG WANG SHAN</text>
+</svg>

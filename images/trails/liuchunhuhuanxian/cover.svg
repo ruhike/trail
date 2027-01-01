@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(221 36% 18%)"/><stop offset="1" stop-color="hsl(261 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(276 70% 72% / .75)"/>
+<polygon points="0,675 0,310 0,381 120,320 240,280 360,279 480,278 600,249 720,223 840,247 960,312 1080,358 1200,359 1200,675" fill="hsl(221 32% 30% / 0.55)"/><polygon points="0,675 0,420 0,366 120,339 240,365 360,408 480,420 600,412 720,429 840,476 960,503 1080,476 1200,426 1200,675" fill="hsl(239 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,502 0,459 120,493 240,545 360,559 480,532 600,511 720,524 840,537 960,508 1080,457 1200,439 1200,675" fill="hsl(257 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">六春湖环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · LIU CHUN HU HUAN XIAN</text>
+</svg>

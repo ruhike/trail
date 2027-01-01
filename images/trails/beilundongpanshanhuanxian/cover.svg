@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(58 36% 18%)"/><stop offset="1" stop-color="hsl(98 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(113 70% 72% / .75)"/>
+<polygon points="0,675 0,329 0,397 120,384 240,371 360,385 480,390 600,349 720,282 840,248 960,265 1080,291 1200,289 1200,675" fill="hsl(58 32% 30% / 0.55)"/><polygon points="0,675 0,409 0,402 120,402 240,438 360,484 480,486 600,441 720,402 840,400 960,405 1080,378 1200,337 1200,675" fill="hsl(76 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,497 0,441 120,460 240,513 360,544 480,530 600,510 720,522 840,545 960,530 1080,478 1200,443 1200,675" fill="hsl(94 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">北仑东盘山环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · BEI LUN DONG PAN SHAN HUAN XIAN</text>
+</svg>

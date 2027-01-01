@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(354 36% 18%)"/><stop offset="1" stop-color="hsl(34 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(49 70% 72% / .75)"/>
+<polygon points="0,675 0,317 0,262 120,223 240,236 360,293 480,336 600,341 720,343 840,373 960,407 1080,393 1200,333 1200,675" fill="hsl(354 32% 30% / 0.55)"/><polygon points="0,675 0,403 0,330 120,328 240,374 360,419 480,425 600,416 720,436 840,473 960,475 1080,428 1200,376 1200,675" fill="hsl(12 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,494 0,428 120,463 240,508 360,516 480,499 600,505 720,541 840,558 960,525 1080,475 1200,461 1200,675" fill="hsl(30 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">霞客古道浮盖山穿越</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · XIA KE GU DAO FU GAI SHAN CHUAN YUE</text>
+</svg>

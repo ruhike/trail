@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(293 36% 18%)"/><stop offset="1" stop-color="hsl(333 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(348 70% 72% / .75)"/>
+<polygon points="0,675 0,306 0,264 120,260 240,298 360,362 480,396 600,376 720,340 840,332 960,335 1080,304 1200,244 1200,675" fill="hsl(293 32% 30% / 0.55)"/><polygon points="0,675 0,418 0,353 120,338 240,374 360,412 480,416 600,410 720,436 840,484 960,500 1080,462 1200,416 1200,675" fill="hsl(311 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,521 0,505 120,511 240,523 360,501 480,464 600,462 720,506 840,547 960,546 1080,529 1200,541 1200,675" fill="hsl(329 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">葛岭仙境大环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · GE LING XIAN JING DA HUAN XIAN</text>
+</svg>

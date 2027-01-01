@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(293 36% 18%)"/><stop offset="1" stop-color="hsl(333 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(348 70% 72% / .75)"/>
+<polygon points="0,675 0,326 0,250 120,253 240,308 360,370 480,389 600,373 720,371 840,391 960,388 1080,335 1200,271 1200,675" fill="hsl(293 32% 30% / 0.55)"/><polygon points="0,675 0,428 0,372 120,414 240,473 360,493 480,471 600,454 720,466 840,473 960,436 1080,377 1200,354 1200,675" fill="hsl(311 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,506 0,492 120,544 240,568 360,544 480,515 600,519 720,535 840,516 960,467 1080,441 1200,465 1200,675" fill="hsl(329 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">老山东线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · LAO SHAN DONG XIAN</text>
+</svg>

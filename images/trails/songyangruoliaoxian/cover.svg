@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(85 36% 18%)"/><stop offset="1" stop-color="hsl(125 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(140 70% 72% / .75)"/>
+<polygon points="0,675 0,302 0,244 120,278 240,282 360,284 480,324 600,381 720,398 840,361 960,316 1080,304 1200,303 1200,675" fill="hsl(85 32% 30% / 0.55)"/><polygon points="0,675 0,396 0,478 120,463 240,416 360,391 480,398 600,392 720,352 840,316 960,330 1080,382 1200,416 1200,675" fill="hsl(103 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,490 0,479 120,437 240,425 360,463 480,506 600,511 720,494 840,503 960,539 1080,553 1200,517 1200,675" fill="hsl(121 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">松阳箬寮岘</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · SONG YANG RUO LIAO XIAN</text>
+</svg>

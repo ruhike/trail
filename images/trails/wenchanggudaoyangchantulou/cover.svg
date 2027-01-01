@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(216 36% 18%)"/><stop offset="1" stop-color="hsl(256 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(271 70% 72% / .75)"/>
+<polygon points="0,675 0,328 0,366 120,306 240,286 360,294 480,284 600,254 720,250 840,300 960,364 1080,388 1200,376 1200,675" fill="hsl(216 32% 30% / 0.55)"/><polygon points="0,675 0,409 0,423 120,402 240,409 360,401 480,360 600,328 720,349 840,402 960,432 1080,426 1200,426 1200,675" fill="hsl(234 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,517 0,523 120,538 240,543 360,507 480,461 600,456 720,493 840,519 960,510 1080,501 1200,530 1200,675" fill="hsl(252 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">文昌古道阳产土楼</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · WEN CHANG GU DAO YANG CHAN TU LOU</text>
+</svg>

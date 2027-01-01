@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(341 36% 18%)"/><stop offset="1" stop-color="hsl(21 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(36 70% 72% / .75)"/>
+<polygon points="0,675 0,310 0,272 120,225 240,218 360,266 480,320 600,336 720,333 840,353 960,392 1080,397 1200,348 1200,675" fill="hsl(341 32% 30% / 0.55)"/><polygon points="0,675 0,400 0,340 120,318 240,351 360,403 480,421 600,412 720,421 840,458 960,479 1080,446 1200,390 1200,675" fill="hsl(359 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,492 0,426 120,443 240,490 360,512 480,499 600,494 720,526 840,556 960,541 1080,491 1200,462 1200,675" fill="hsl(17 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">凯乐石莫干山跑山赛100km</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · KAI LE SHI MO GAN SHAN PAO SHAN SAI</text>
+</svg>

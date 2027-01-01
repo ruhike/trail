@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(116 36% 18%)"/><stop offset="1" stop-color="hsl(156 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(171 70% 72% / .75)"/>
+<polygon points="0,675 0,318 0,259 120,312 240,334 360,332 480,351 600,394 720,412 840,373 960,312 1080,284 1200,288 1200,675" fill="hsl(116 32% 30% / 0.55)"/><polygon points="0,675 0,404 0,479 120,466 240,411 360,368 480,369 600,381 720,365 840,338 960,349 1080,405 1200,453 1200,675" fill="hsl(134 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,494 0,481 120,456 240,443 360,477 480,529 600,545 720,522 840,506 960,523 1080,537 1200,508 1200,675" fill="hsl(152 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">西行古道环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · XI XING GU DAO HUAN XIAN</text>
+</svg>

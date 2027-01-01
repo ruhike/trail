@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(190 36% 18%)"/><stop offset="1" stop-color="hsl(230 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(245 70% 72% / .75)"/>
+<polygon points="0,675 0,335 0,408 120,359 240,338 360,339 480,318 600,268 720,238 840,265 960,321 1080,352 1200,351 1200,675" fill="hsl(190 32% 30% / 0.55)"/><polygon points="0,675 0,412 0,370 120,345 240,367 360,388 480,379 600,370 720,403 840,462 960,488 1080,464 1200,433 1200,675" fill="hsl(208 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,498 0,437 120,477 240,522 360,528 480,509 600,514 720,545 840,556 960,518 1080,468 1200,457 1200,675" fill="hsl(226 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">高骊山环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · GAO LI SHAN HUAN XIAN</text>
+</svg>

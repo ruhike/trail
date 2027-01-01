@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(325 36% 18%)"/><stop offset="1" stop-color="hsl(5 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(20 70% 72% / .75)"/>
+<polygon points="0,675 0,322 0,289 120,294 240,274 360,240 480,243 600,298 720,357 840,374 960,363 1080,369 1200,395 1200,675" fill="hsl(325 32% 30% / 0.55)"/><polygon points="0,675 0,406 0,396 120,427 240,422 360,421 480,452 600,483 720,467 840,411 960,372 1080,375 1200,385 1200,675" fill="hsl(343 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,515 0,583 120,552 240,509 360,501 480,517 600,509 720,470 840,449 960,479 1080,527 1200,543 1200,675" fill="hsl(1 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">永康龙溪山</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · YONG KANG LONG XI SHAN</text>
+</svg>

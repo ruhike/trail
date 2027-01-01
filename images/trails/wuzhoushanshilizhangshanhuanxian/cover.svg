@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(235 36% 18%)"/><stop offset="1" stop-color="hsl(275 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(290 70% 72% / .75)"/>
+<polygon points="0,675 0,337 0,293 120,322 240,322 360,333 480,380 600,428 720,426 840,378 960,338 1080,332 1200,328 1200,675" fill="hsl(235 32% 30% / 0.55)"/><polygon points="0,675 0,433 0,516 120,483 240,435 360,419 480,427 600,415 720,374 840,353 960,386 1080,441 1200,464 1200,675" fill="hsl(253 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,529 0,503 120,469 240,476 360,524 480,561 600,555 720,538 840,553 960,583 1080,580 1200,532 1200,675" fill="hsl(271 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">五洲山十里长山环线</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · WU ZHOU SHAN SHI LI ZHANG SHAN HUAN XIAN</text>
+</svg>

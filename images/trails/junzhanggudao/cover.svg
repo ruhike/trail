@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(92 36% 18%)"/><stop offset="1" stop-color="hsl(132 42% 34%)"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="930" cy="150" r="64" fill="hsl(147 70% 72% / .75)"/>
+<polygon points="0,675 0,306 0,325 120,278 240,272 360,276 480,251 600,221 720,236 840,297 960,351 1080,358 1200,347 1200,675" fill="hsl(92 32% 30% / 0.55)"/><polygon points="0,675 0,418 0,423 120,417 240,423 360,399 480,353 600,337 720,375 840,424 960,437 1080,428 1200,442 1200,675" fill="hsl(110 32% 25% / 0.7100000000000001)"/><polygon points="0,675 0,521 0,532 120,550 240,540 360,493 480,457 600,472 720,510 840,521 960,506 1080,510 1200,551 1200,675" fill="hsl(128 32% 20% / 0.8700000000000001)"/>
+<rect x="0" y="540" width="1200" height="135" fill="rgba(5,14,10,.42)"/>
+<text x="58" y="600" font-family="Songti SC, Noto Serif SC, serif" font-size="46" font-weight="700" fill="#f6f8ef">军嶂古道</text>
+<text x="60" y="636" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#d5e6d6">RUHIKE · JUN ZHANG GU DAO</text>
+</svg>
