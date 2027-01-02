@@ -1,7 +1,7 @@
-(()=>{let e=document.getElementById(`trailExplorerCfg`),t=document.getElementById(`teGrid`);if(!e||!t)return;let n=JSON.parse(e.textContent||`{}`),r=n.lang===`en`?`en`:`zh`,i=(e,t)=>r===`en`?t:e,a=e=>document.getElementById(e),o=a(`teQuery`),s=a(`teProvince`),c=a(`teTag`),l=a(`teDifficulty`),u=a(`teLength`),d=a(`teSort`),f=a(`teTrack`),p=a(`teCount`),m=a(`teShown`),h=a(`teMore`),g=a(`teEmpty`),_=a(`teStatus`),v=e=>String(e??``).replace(/[&<>"']/g,e=>({"&":`&amp;`,"<":`&lt;`,">":`&gt;`,'"':`&quot;`,"'":`&#39;`})[e]),y=e=>Number(e||0).toLocaleString(`en-US`),b=e=>Number.isInteger(Number(e))?String(e):Number(e).toFixed(1),x=e=>r===`en`?String(e||``).replace(/天/g,` d`).replace(/小时/g,` h`).replace(/分钟/g,` min`).replace(/\s+/g,` `).trim():String(e||``),S=[],C=()=>window.innerWidth<=600?6:n.pageSize||12,w=C(),T={q:``,province:`all`,tag:`all`,difficulty:`all`,length:`all`,sort:`default`,trackOnly:!1};function E(e){let t=e.trackStatus===`ready`,n=(e.tags||[]).slice(0,3).map(e=>`<span class="chip">#${v(e.name)}</span>`).join(``),r=(e.tags||[]).length>3?`<span class="th-exp-card__more">+${e.tags.length-3}</span>`:``;return`<article class="card th-exp-card">
+(()=>{let e=document.getElementById(`trailExplorerCfg`),t=document.getElementById(`teGrid`);if(!e||!t)return;let n=JSON.parse(e.textContent||`{}`),r=n.lang===`en`?`en`:`zh`,i=(e,t)=>r===`en`?t:e,a=e=>document.getElementById(e),o=a(`teQuery`),s=a(`teProvince`),c=a(`teTag`),l=a(`teDifficulty`),u=a(`teLength`),d=a(`teSort`),f=a(`teTrack`),p=a(`teCount`),m=a(`teShown`),h=a(`teMore`),g=a(`teEmpty`),_=a(`teStatus`),v=e=>String(e??``).replace(/[&<>"']/g,e=>({"&":`&amp;`,"<":`&lt;`,">":`&gt;`,'"':`&quot;`,"'":`&#39;`})[e]),y=e=>Number(e||0).toLocaleString(`en-US`),b=e=>Number.isInteger(Number(e))?String(e):Number(e).toFixed(1),x=e=>r===`en`?String(e||``).replace(/天/g,` d`).replace(/小时/g,` h`).replace(/分钟/g,` min`).replace(/\s+/g,` `).trim():String(e||``),S=[],C=()=>window.innerWidth<=600?6:n.pageSize||12,w=C(),T={q:``,province:`all`,tag:`all`,difficulty:`all`,length:`all`,sort:`default`,trackOnly:!1};function E(e){let t=e.trackStatus===`ready`,n=e.slug===`xihubiaoyi`?i(`旗舰 · 实测轨迹`,`FLAGSHIP · RECORDED TRACK`):t?i(`OSM 开源轨迹 · 非实测`,`OSM OPEN ROUTE · NOT MEASURED`):i(`路线档案`,`ROUTE DOSSIER`),r=(e.tags||[]).slice(0,3).map(e=>`<span class="chip">#${v(e.name)}</span>`).join(``),a=(e.tags||[]).length>3?`<span class="th-exp-card__more">+${e.tags.length-3}</span>`:``;return`<article class="card th-exp-card">
         <a class="th-exp-card__media" href="${v(e.url)}" aria-label="${v(e.name)}">
           <img src="${v(e.cover)}" alt="${v(e.name)}" loading="lazy" decoding="async">
-          <span class="th-exp-card__badge${t?` is-ready`:``}">${t?i(`旗舰 · 实测轨迹`,`FLAGSHIP · RECORDED TRACK`):i(`路线档案`,`ROUTE DOSSIER`)}</span>
+          <span class="th-exp-card__badge${t?` is-ready`:``}">${n}</span>
         </a>
         <div class="th-exp-card__body">
           <div class="th-exp-card__meta"><span>${v(e.provinceName)}</span><span>${i(`难度`,`Grade`)} ${v(e.difficulty)} ${i(`级`,``)}</span></div>
@@ -15,7 +15,7 @@
             <div><b>${v(e.waypointCount)}</b><span>${i(`途经点`,`waypoints`)}</span></div>
           </div>
           <div class="th-exp-card__foot">
-            <div class="th-exp-card__tags">${n}${r}</div>
+            <div class="th-exp-card__tags">${r}${a}</div>
             <a class="th-exp-card__go" href="${v(e.url)}">${i(`读档案 →`,`Read dossier →`)}</a>
           </div>
         </div>

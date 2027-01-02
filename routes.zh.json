@@ -2661,21 +2661,21 @@
     "province": "china/zhejiang",
     "provinceName": "浙江",
     "difficulty": 5,
-    "distanceKm": 15,
-    "ascentM": 1400,
+    "distanceKm": 14.2,
+    "ascentM": 1340,
     "durationHours": "7小时",
-    "summary": "清凉峰北环线，好走但景色一般，全程基本在树林里面，一段平缓路一段爬升路",
+    "summary": "从杭州市临安区清凉峰镇浙川村出发，约 14.2 km 环走清凉峰主峰区域，累计爬升约 1,340 m。前半程持续林道爬升，约 7.5 km 抵达主峰附近，后半程沿山脊与溪谷下撤；OSM 开源路线轨迹（非实测），高程由 SRTM 90 m DEM 推算。",
     "cover": "/images/trails/qingliangfengbeixian/cover.svg",
-    "trackStatus": "pending",
+    "trackStatus": "ready",
     "tier": "standard",
-    "waypointCount": 5,
+    "waypointCount": 8,
     "tags": [
       {
         "slug": "huanxian",
         "name": "环形路线"
       }
     ],
-    "wp": "乡间小道 树林区 多条小溪 乱石下坡段 岔路口右转"
+    "wp": "起点·浙川村 林道爬升段 山脊过渡段 峰顶岔口 清凉峰主峰 乱石下坡段 溪谷林道 终点·浙川村外"
   },
   {
     "slug": "shangyufuzhishan",

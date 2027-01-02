@@ -2655,27 +2655,27 @@
   {
     "slug": "qingliangfengbeixian",
     "order": 77,
-    "name": "Qing Liang Feng Bei Xian",
+    "name": "Qingliang Peak North Trail",
     "url": "/en/trails/qingliangfengbeixian/",
     "region": "China · Zhejiang · Hangzhou · Linan",
     "province": "china/zhejiang",
     "provinceName": "Zhejiang",
     "difficulty": 5,
-    "distanceKm": 15,
-    "ascentM": 1400,
+    "distanceKm": 14.2,
+    "ascentM": 1340,
     "durationHours": "7小时",
-    "summary": "Qing Liang Feng Bei Xian is a spirit transformation route in Zhejiang, Hangzhou, Linan — 15.0 km with about 1400 m of ascent, known for loop route.",
+    "summary": "A 14.2 km loop from Zhechuan Village in Qingliangfeng Town, Lin’an, circling the Qingliang Peak area with about 1,340 m of ascent. A sustained forest climb leads to the summit area at about 7.5 km, then a ridge and valley descent returns; geometry is an OSM open route (not field-measured) with SRTM 90 m DEM elevations.",
     "cover": "/images/trails/qingliangfengbeixian/cover.svg",
-    "trackStatus": "pending",
+    "trackStatus": "ready",
     "tier": "standard",
-    "waypointCount": 5,
+    "waypointCount": 8,
     "tags": [
       {
         "slug": "huanxian",
         "name": "Loop Route"
       }
     ],
-    "wp": "乡间小道 树林区 多条小溪 乱石下坡段 岔路口右转"
+    "wp": "起点·浙川村 林道爬升段 山脊过渡段 峰顶岔口 清凉峰主峰 乱石下坡段 溪谷林道 终点·浙川村外"
   },
   {
     "slug": "shangyufuzhishan",
