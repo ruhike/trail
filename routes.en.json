@@ -2675,7 +2675,7 @@
         "name": "Loop Route"
       }
     ],
-    "wp": "起点·浙川村 林道爬升段 山脊过渡段 峰顶岔口 清凉峰主峰 乱石下坡段 溪谷林道 终点·浙川村外"
+    "wp": "Start · Zhechuan Village Forest Track Climb Ridge Transition Summit Junction Qingliang Peak Rocky Descent Valley Forest Track Finish · Outside Zhechuan"
   },
   {
     "slug": "shangyufuzhishan",
@@ -3329,20 +3329,20 @@
   {
     "slug": "tianmushansanjian",
     "order": 99,
-    "name": "Tian Mu Shan San Jian",
+    "name": "Tianmu Three Peaks Traverse",
     "url": "/en/trails/tianmushansanjian/",
     "region": "China · Zhejiang · Hangzhou · Linan",
     "province": "china/zhejiang",
     "provinceName": "Zhejiang",
     "difficulty": 5,
-    "distanceKm": 27,
+    "distanceKm": 25.6,
     "ascentM": 1800,
-    "durationHours": "10-12小时",
-    "summary": "Tian Mu Shan San Jian is a spirit transformation route in Zhejiang, Hangzhou, Linan — 27.0 km with about 1800 m of ascent, known for point-to-point, temples & shrines.",
+    "durationHours": "10–12 小时",
+    "summary": "A 25.6 km point-to-point traverse from Langguang Village in Lin’an, Hangzhou, to Zhoujia in Longgang Town, with about 1,800 m of ascent. The track follows the Tianmu ridge across Taizi Peak (1,557 m on OSM), Maxiao Ridge, Baizhangling pass, Huayanshi (1,598 m, the high point) and Tonggong Peak (1,554 m), then descends to Zhoujia. Geometry is an OSM open route (not field-measured); elevations come from SRTM 90 m DEM.",
     "cover": "/images/trails/tianmushansanjian/cover.svg",
-    "trackStatus": "pending",
+    "trackStatus": "ready",
     "tier": "standard",
-    "waypointCount": 5,
+    "waypointCount": 10,
     "tags": [
       {
         "slug": "chuanyue",
@@ -3353,7 +3353,7 @@
         "name": "Temples & Shrines"
       }
     ],
-    "wp": "太子尖日出观景台 上马啸岭古道 百丈岭高山草甸 童公尖乱石阵 杜鹃湖湿地"
+    "wp": "Start · Langguang Village Taizi Peak Maxiao Ridge Shangmaxiao Ridge Path Zhongmaxiao Ridge Xiamaxiao Ridge Baizhangling Pass Huayanshi Tonggong Peak Finish · Zhoujia"
   },
   {
     "slug": "tiantaishanmaidaxian",
@@ -8096,20 +8096,20 @@
   {
     "slug": "jixilongxushanhuanxian",
     "order": 238,
-    "name": "Ji Xi Long Xu Shan Huan Xian",
+    "name": "Jixi Longxu Mountain Loop",
     "url": "/en/trails/jixilongxushanhuanxian/",
     "region": "China · Anhui · Xuancheng · Jixi County",
     "province": "china/anhui",
     "provinceName": "Anhui",
     "difficulty": 4,
-    "distanceKm": 10.47,
-    "ascentM": 964,
-    "durationHours": "6-8小时",
-    "summary": "Ji Xi Long Xu Shan Huan Xian is a nascent soul route in Anhui, Xuancheng, Jixi County — 10.5 km with about 964 m of ascent, known for loop route, point-to-point, steep descents.",
+    "distanceKm": 9.6,
+    "ascentM": 860,
+    "durationHours": "6–8 小时",
+    "summary": "A 9.6 km loop from Longchuan Village in Jixi County, Xuancheng, Anhui, with about 860 m of ascent. Stone paths and forest tracks lead to a demanding scramble section (km 2.6–4.3, tagged demanding_mountain_hiking on OSM), a summit spur and a ridge descent. The geometry is an OSM open route, not a field survey; elevations come from SRTM 90 m DEM.",
     "cover": "/images/trails/jixilongxushanhuanxian/cover.svg",
-    "trackStatus": "pending",
+    "trackStatus": "ready",
     "tier": "standard",
-    "waypointCount": 7,
+    "waypointCount": 8,
     "tags": [
       {
         "slug": "huanxian",
@@ -8124,7 +8124,7 @@
         "name": "Steep Descents"
       }
     ],
-    "wp": "油菜花田 人工台阶 垂直木梯 高山沙漠 风化石柱 龙须草甸 废弃景区大门"
+    "wp": "Start · Longchuan Village Mountain Path Climb Demanding Scramble Summit Junction Longxu Mountain Summit Ridge Descent Final Track Finish · Outside Longchuan"
   },
   {
     "slug": "jixiwujianhuanxian",
@@ -9524,14 +9524,14 @@
     "province": "world",
     "provinceName": "World",
     "difficulty": 3,
-    "distanceKm": 70,
-    "ascentM": 3000,
-    "durationHours": "4-5天",
-    "summary": "Kumano Kodo is a golden core route in Asia, Japan — 70.0 km with about 3000 m of ascent, known for pilgrimage, world heritage, ancient trail.",
+    "distanceKm": 36,
+    "ascentM": 1950,
+    "durationHours": "2–3 天",
+    "summary": "This page covers the core Nakahechi main line of Kumano Kodo: about 36.0 km from Takijiri-oji (Takijiri bus stop) in Tanabe, Wakayama, to Kumano Hongu Taisha, with roughly 1,950 m of ascent and 1,960 m of descent (smoothed SRTM 90 m DEM). It links Takijiri-oji, Takahara Kumano Shrine, Gyuba-doji, Chikatsuyu-oji, Tsugizakura-oji, Mikoshi Pass and Hosshinmon-oji. The track is an OSM open route, not field-measured — plan two to three gentle days.",
     "cover": "/images/trails/kumanokodo/cover.svg",
-    "trackStatus": "pending",
+    "trackStatus": "ready",
     "tier": "standard",
-    "waypointCount": 8,
+    "waypointCount": 17,
     "tags": [
       {
         "slug": "chaosheng",
@@ -9546,7 +9546,7 @@
         "name": "Ancient Trail"
       }
     ],
-    "wp": "纪伊田边站 近露王子 发心门王子 果无山 熊野本宫大社 小口 熊野那智大社 熊野速玉大社"
+    "wp": "Start · Takijiri-oji Funezu-oji Ruins Takahara Kumano Shrine Daimon-oji Jujo-oji Uwadawa Teahouse Ruins Hashiori Pass Gyuba-doji Chikatsuyu-oji Hisohara-oji Tsugizakura-oji Kobiro-oji Mikoshi Pass Hosshinmon-oji Fushigami-oji Haraido-oji Finish · Kumano Hongu Taisha"
   },
   {
     "slug": "huicholroute",
@@ -9590,21 +9590,21 @@
     "province": "world",
     "provinceName": "World",
     "difficulty": 4,
-    "distanceKm": 43,
-    "ascentM": 1800,
+    "distanceKm": 35.8,
+    "ascentM": 2560,
     "durationHours": "4天3晚",
-    "summary": "Inca Trail to Machu Picchu is a nascent soul route in South America, Peru — 43.0 km with about 1800 m of ascent, known for world heritage.",
+    "summary": "A 35.8 km main-path traverse from the Choquellusca area in Machupicchu District, Cusco, toward Puente Ruinas / Machu Picchu town, with about 2,560 m of ascent and 3,210 m of descent (smoothed SRTM 90 m DEM). The track passes Willkarakay, Dead Woman’s Pass (4,215 m on OSM, the high point), Runkuraqay, Sayacmarca, Phuyupatamarca, Intipata, the Sun Gate and Machu Picchu citadel. It is an OSM open route, not field-measured; an official permit and licensed guide are required.",
     "cover": "/images/trails/incatrail/cover.svg",
-    "trackStatus": "pending",
+    "trackStatus": "ready",
     "tier": "standard",
-    "waypointCount": 9,
+    "waypointCount": 13,
     "tags": [
       {
         "slug": "shijie",
         "name": "World Heritage"
       }
     ],
-    "wp": "Km82出发点 帕塔拉克塔遗址 Wayllabamba营地 死女人山口 Sayacmarca遗址 Phuyupatamarca遗址 Wiñay Wayna 太阳门 马丘比丘"
+    "wp": "Start · Choquellusca area Q'hanamarca Ruins Willkarakay Ruins Cloud Forest Climb Dead Woman’s Pass (Warmi Wañusca) Runkuraqay Ruins Runkurakay Pass Sayacmarca Ruins Phuyupatamarca Ruins Intipata Ruins Intipunku (Sun Gate) Machu Picchu Citadel Finish · Toward Puente Ruinas"
   },
   {
     "slug": "baviaanscamino",

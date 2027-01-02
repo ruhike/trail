@@ -3335,14 +3335,14 @@
     "province": "china/zhejiang",
     "provinceName": "浙江",
     "difficulty": 5,
-    "distanceKm": 27,
+    "distanceKm": 25.6,
     "ascentM": 1800,
-    "durationHours": "10-12小时",
-    "summary": "浙西屋脊穿越线，太子尖云海与百丈岭雾凇为两大奇观，冬季需配备冰爪通过童公尖冰瀑区",
+    "durationHours": "10–12 小时",
+    "summary": "从杭州临安浪广村到龙岗镇周家的 25.6 km 点对点穿越，累计爬升约 1,800 m。轨迹沿浙西天目山脊连续经过太子尖（OSM 1,557 m）、马啸岭、百丈岭、花岩石（OSM 1,598 m，全线最高）与童公尖（OSM 1,554 m），再长降至周家；轨迹为 OSM 开源路线（非实测），高程由 SRTM 90 m DEM 推算。",
     "cover": "/images/trails/tianmushansanjian/cover.svg",
-    "trackStatus": "pending",
+    "trackStatus": "ready",
     "tier": "standard",
-    "waypointCount": 5,
+    "waypointCount": 10,
     "tags": [
       {
         "slug": "chuanyue",
@@ -3353,7 +3353,7 @@
         "name": "寺庙道观"
       }
     ],
-    "wp": "太子尖日出观景台 上马啸岭古道 百丈岭高山草甸 童公尖乱石阵 杜鹃湖湿地"
+    "wp": "起点·浪广村 太子尖 马啸岭 上马啸岭古道 中马啸岭 下马啸岭 百丈岭 花岩石 童公尖 终点·周家"
   },
   {
     "slug": "tiantaishanmaidaxian",
@@ -8102,14 +8102,14 @@
     "province": "china/anhui",
     "provinceName": "安徽省",
     "difficulty": 4,
-    "distanceKm": 10.47,
-    "ascentM": 964,
-    "durationHours": "6-8小时",
-    "summary": "华东罕见风化石地貌穿越，含近乎垂直的木梯攀爬与碎石坡速降地形",
+    "distanceKm": 9.6,
+    "ascentM": 860,
+    "durationHours": "6–8 小时",
+    "summary": "从安徽宣城绩溪县龙川村出发的 9.6 km 环线，累计爬升约 860 m。前段由古道石阶进入山体，约 2.6–4.3 km 进入 OSM 标注为 demanding_mountain_hiking 的险峻攀爬段，经主峰往返支线后沿山脊下撤；轨迹为 OSM 开源路线（非实测），高程由 SRTM 90 m DEM 推算。",
     "cover": "/images/trails/jixilongxushanhuanxian/cover.svg",
-    "trackStatus": "pending",
+    "trackStatus": "ready",
     "tier": "standard",
-    "waypointCount": 7,
+    "waypointCount": 8,
     "tags": [
       {
         "slug": "huanxian",
@@ -8124,7 +8124,7 @@
         "name": "陡降路段"
       }
     ],
-    "wp": "油菜花田 人工台阶 垂直木梯 高山沙漠 风化石柱 龙须草甸 废弃景区大门"
+    "wp": "起点·龙川村 山道爬升段 险峻攀爬段 峰顶岔口 龙须山主峰 山脊下撤段 林道收尾 终点·龙川村外"
   },
   {
     "slug": "jixiwujianhuanxian",
@@ -9524,14 +9524,14 @@
     "province": "world",
     "provinceName": "世界",
     "difficulty": 3,
-    "distanceKm": 70,
-    "ascentM": 3000,
-    "durationHours": "4-5天",
-    "summary": "2004年列入世界文化遗产，包含熊野古道、高野山町石道、大峰奥驱道等多条千年参拜道，核心是连接熊野三山的中边路。与西班牙朝圣之路是全球唯一官方互认的朝圣步道，走完两条可领取「双朝圣者证书」。",
+    "distanceKm": 36,
+    "ascentM": 1950,
+    "durationHours": "2–3 天",
+    "summary": "本页轨迹覆盖熊野古道中边路主线：从和歌山县田边市滝尻王子（滝尻バス停）到熊野本宫大社，约 36.0 km，累计爬升约 1,950 m、下降约 1,960 m（SRTM 90 m DEM 平滑测算）。沿途串联滝尻王子、高原熊野神社、牛馬童子、近露王子、継桜王子、三越峠、発心門王子等王子社与古道节点；轨迹为 OSM 开源路线（非实测），建议拆成 2–3 天慢走。",
     "cover": "/images/trails/kumanokodo/cover.svg",
-    "trackStatus": "pending",
+    "trackStatus": "ready",
     "tier": "standard",
-    "waypointCount": 8,
+    "waypointCount": 17,
     "tags": [
       {
         "slug": "chaosheng",
@@ -9546,7 +9546,7 @@
         "name": "古道"
       }
     ],
-    "wp": "纪伊田边站 近露王子 发心门王子 果无山 熊野本宫大社 小口 熊野那智大社 熊野速玉大社"
+    "wp": "起点·滝尻王子 不寝王子跡 高原熊野神社 大門王子 十丈王子 上多和茶屋跡 箸折峠 牛馬童子 近露王子 比曽原王子 継桜王子 小広王子 三越峠 発心門王子 伏拝王子 祓戸王子 终点·熊野本宮大社"
   },
   {
     "slug": "huicholroute",
@@ -9590,21 +9590,21 @@
     "province": "world",
     "provinceName": "世界",
     "difficulty": 4,
-    "distanceKm": 43,
-    "ascentM": 1800,
+    "distanceKm": 35.8,
+    "ascentM": 2560,
     "durationHours": "4天3晚",
-    "summary": "2014年由秘鲁、玻利维亚、厄瓜多尔等南美6国联合列入世界文化遗产。整个路网全长约3万公里，是印加帝国的交通大动脉。其中最知名的可徒步段是马丘比丘经典印加古道（43公里），沿途穿越云雾森林、高山隘口，终点从太阳门俯瞰马丘比丘，是全球最顶级的文化徒步体验之一。",
+    "summary": "从库斯科大区马丘比丘区 Choquellusca 一带到普恩特鲁伊纳斯/马丘比丘镇方向的 35.8 km 主路径穿越，累计爬升约 2,560 m、下降约 3,210 m（SRTM 90 m DEM 平滑测算）。轨迹经 Willkarakay、死妇人垭口（OSM 4,215 m，全线最高）、Runkuraqay、Sayacmarca、Phuyupatamarca、Intipata、太阳门与马丘比丘城堡；属 OSM 开源路线（非实测），进入需官方许可与持证向导。",
     "cover": "/images/trails/incatrail/cover.svg",
-    "trackStatus": "pending",
+    "trackStatus": "ready",
     "tier": "standard",
-    "waypointCount": 9,
+    "waypointCount": 13,
     "tags": [
       {
         "slug": "shijie",
         "name": "世界文化遗产"
       }
     ],
-    "wp": "Km82出发点 帕塔拉克塔遗址 Wayllabamba营地 死女人山口 Sayacmarca遗址 Phuyupatamarca遗址 Wiñay Wayna 太阳门 马丘比丘"
+    "wp": "起点·Choquellusca 一带 Q'hanamarca 遗址 Willkarakay 遗址 云雾森林爬升段 死妇人垭口 Runkuraqay 遗址 Runkurakay 垭口 Sayacmarca 遗址 Phuyupatamarca 遗址 Intipata 遗址 太阳门 Intipunku 马丘比丘城堡 终点·普恩特鲁伊纳斯方向"
   },
   {
     "slug": "baviaanscamino",
